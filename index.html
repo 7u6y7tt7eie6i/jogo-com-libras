@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA - Meu Jogo Favorito</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #333;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .avatar-container {
+            margin: 20px;
+            border: 2px solid #fff;
+            display: inline-block;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .game-details {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #1c1c1c;
+            border-radius: 10px;
+        }
+        .game-details h2 {
+            color: #00b0b9;
+            font-size: 2em;
+        }
+        .game-details p {
+            font-size: 1.1em;
+            line-height: 1.6em;
+        }
+        .buttons-container {
+            margin-top: 20px;
+        }
+        button {
+            background-color: #00b0b9;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        button:hover {
+            background-color: #00a0a0;
+        }
+        #game-video {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .comment-section {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #1c1c1c;
+            border-radius: 10px;
+        }
+        .comment-section h3 {
+            color: #00b0b9;
+            font-size: 2em;
+        }
+        .comment {
+            background-color: #333;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FIFA - O Melhor Jogo de Futebol</h1>
+</header>
+
+<div class="avatar-container">
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/..." alt="Avatar do Jogo" class="avatar">
+    <p><strong> FIFA:</strong> Jogador profissional em busca do ouro.</p>
+</div>
+
+<div class="game-details">
+    <h2>Detalhes do Jogo</h2>
+    <p><strong>FIFA</strong> A é uma série de jogos de futebol desenvolvida e publicada pela EA Sports...</p>
+    <p><strong>Características:</strong></p>
+    <ul>
+        <li>Modos de Jogo: Carreira, Ultimate Team, Amistosos.</li>
+        <li>Fases: Jogo Rápido, Copa do Mundo, Liga dos Campeões.</li>
+        <li>Manhas: Gol de bicicleta, dribles secretos, e muito mais.</li>
+        <li>Hacks: Melhoria de habilidades rápidas e construção de times invencíveis no Ultimate Team.</li>
+    </ul>
+</div>
+
+<div class="buttons-container">
+    <button onclick="toggleMusic()">Ligar/Desligar Música</button>
+    <button onclick="toggleVideo()">Ligar/Desligar Vídeo</button>
+</div>
+
+<audio id="background-music" loop>
+    <source src="https://www.example.com/musica-fifa.mp3" type="audio/mp3">
+    Seu navegador não suporta áudio.
+</audio>
+
+<video id="game-video" controls>
+    <source src="https://www.example.com/video-fifa.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+</video>
+
+<!-- Vídeo adicional do YouTube -->
+<iframe width="100%" height="400" src="https://www.youtube.com/embed/t5lk3JMq12M?si=-Y9RIkPqU_1GRJE1" 
+    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
+    encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
+</iframe>
+
+<div class="comment-section">
+    <h3>Comentários sobre as Fases</h3>
+    <div class="comment">
+        <strong>Jogador1:</strong> "A fase da Copa do Mundo é incrível! A emoção de disputar a final é indescritível."
+    </div>
+    <div class="comment">
+        <strong>Jogador2:</strong> "No Ultimate Team, uma das melhores dicas é sempre investir em jogadores mais baratos no início para montar seu time."
+    </div>
+</div>
+
+<!-- Integração VLibras -->
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+<script>
+    let musicPlaying = false;
+    let videoPlaying = false;
+
+    function toggleMusic() {
+        const music = document.getElementById('background-music');
+        if (musicPlaying) {
+            music.pause();
+        } else {
+            music.play();
+        }
+        musicPlaying = !musicPlaying;
+    }
+
+    function toggleVideo() {
+        const video = document.getElementById('game-video');
+        if (videoPlaying) {
+            video.pause();
+        } else {
+            video.play();
+        }
+        videoPlaying = !videoPlaying;
+    }
+</script>
+
+</body>
+</html>
